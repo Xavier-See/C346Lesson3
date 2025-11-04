@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, Image, ScrollView } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
-// Functional component with 4 props: title, year, icon_name, poster
+// Functional component with 4 props: title, year, icon_name, poster (test)
 const Movie = ({ title, year, icon_name, poster }) => {
   return (
     <View style={styles.movieBox}>
